@@ -1,0 +1,2 @@
+docker build --platform linux/amd64 -t tizappdev/whisper-transcribe:v2 .
+docker push tizappdev/whisper-transcribe:v2
